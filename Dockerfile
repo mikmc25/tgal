@@ -1,6 +1,6 @@
-FROM alpine:3.18
-RUN apk add --no-cache libstdc++
+FROM node:18-alpine
 WORKDIR /app
-COPY stremio-addon .
-RUN chmod +x stremio-addon
-CMD ["./stremio-addon"]
+COPY package*.json ./
+RUN npm install --production
+COPY . .
+CMD ["node", "server.js"]  # ← Verify this filename matches your actual main file
