@@ -1,5 +1,5 @@
 FROM alpine:latest
 WORKDIR /app
-COPY stremio-addon ./  # ← Must exist and be built for Linux
+COPY stremio-addon .
 RUN chmod +x stremio-addon
-CMD ["./stremio-addon"]
+CMD ./stremio-addon
