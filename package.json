@@ -1,0 +1,7 @@
+{
+  "name": "stremio-hf",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "./stremio-addon"
+  }
+}
