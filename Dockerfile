@@ -1,6 +1,5 @@
-FROM node:18-alpine
+FROM alpine:latest
 WORKDIR /app
-COPY package*.json ./
-RUN npm install --production
-COPY . .
-CMD ["node", "server.js"]  # ← Verify this filename matches your actual main file
+COPY stremio-addon ./  # ← Must exist and be built for Linux
+RUN chmod +x stremio-addon
+CMD ["./stremio-addon"]
