@@ -42,7 +42,7 @@ function parseSizeToBytes(size) {
 // Extract magnet link and size from detail page
 async function extractMagnetLink(url) {
     try {
-        const proxyUrl = `https://cloudproxy2.h-y.workers.dev/?url=${encodeURIComponent(url)}`;
+        const proxyUrl = `https://cors-proxy.viren070.me/?url=${encodeURIComponent(url)}`;
         const response = await fetch(proxyUrl, {
             headers: {
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/134.0.0.0 Safari/537.36',
@@ -74,7 +74,7 @@ async function fetchRSSFeeds(searchQuery, type) {
     const encodedQuery = encodeURIComponent(searchQuery);
     const category = type === 'series' ? 'TV' : 'Movies';
     const searchUrl = `https://torrentgalaxy.one/get-posts/keywords:${encodedQuery}:category:${category}:category:Other/`;
-    const proxyUrl = `https://cloudproxy2.h-y.workers.dev/?url=${encodeURIComponent(searchUrl)}`;
+    const proxyUrl = `https://cors-proxy.viren070.me/?url=${encodeURIComponent(searchUrl)}`;
 
     try {
         const response = await fetch(proxyUrl, {
