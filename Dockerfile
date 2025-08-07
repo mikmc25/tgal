@@ -1,5 +1,12 @@
-FROM ubuntu:22.04
+FROM node:20
+
 WORKDIR /app
-COPY stremio-addon .
-RUN chmod +x stremio-addon
-CMD ["/app/stremio-addon"]
+
+COPY package*.json ./
+RUN npm install
+
+COPY . .
+
+EXPOSE 7001
+
+CMD ["node", "server.js"]

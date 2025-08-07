@@ -1,7 +1,36 @@
 {
-  "name": "stremio-hf",
+  "name": "torrentgalaxy-premiumize-stremio",
   "version": "1.0.0",
+  "description": "Stremio addon for TorrentGalaxy with Premiumize integration",
+  "main": "server.js",
+  "type": "module",
   "scripts": {
-    "start": "./stremio-addon"
-  }
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "esbuild": "^0.19.12",
+    "nodemon": "^3.0.2"
+  },
+  "private": true,
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "torrent",
+    "premiumize",
+    "streaming"
+  ],
+  "author": "",
+  "license": "MIT"
 }
