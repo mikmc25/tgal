@@ -3,7 +3,7 @@ import { fetchRSSFeeds } from './torrentgalaxy.js';
 import { PM } from './pm.js';
 
 const app = express();
-const port = process.env.PORT || 7001;
+const port = process.env.PORT || 7860;
 const TMDB_API_KEY = 'f051e7366c6105ad4f9aafe4733d9dae';
 const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
 
